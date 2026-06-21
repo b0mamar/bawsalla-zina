@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Bawsala Cast B2B Dashboard",
+  "description": "منصة بوصلة كاست التفاعلية المتكاملة لروضة رياحين الجنة - تجمع بين لوحة تحكم الشركات B2B لقياس التفاعل العاطفي وتحليل مشاعر المستمعين، وتطبيق المستمعين المستقل B2C لاستماع تفاعلي فوري والحصول على كوبونات مكافآت الجوائز.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
